@@ -1,0 +1,13 @@
+# Isi 8 baris lirik di bawah ini, SATU baris per baris, urutan sama dengan lagunya.
+# Baris yang diawali tanda # dan baris kosong diabaikan.
+# Baris 6, 7, 8 harus punya SATU KOMA (misalnya "Frasa satu, frasa dua"),
+# karena timing.json membagi tiga baris itu jadi dua frasa.
+
+But you should know that I die slow
+Running through the halls of your haunted home
+And the toughest part is that we both know
+What happened to you
+Why you're out on your own
+Merry Christmas, please don't call
+Merry Christmas, I'm not yours at all
+Merry Christmas, please don't call me
